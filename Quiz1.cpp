@@ -13,10 +13,10 @@ int main(){
         cin >> TempInCelsius;
         TempInFahrenheit = (TempInCelsius * 9.0/5.0) + 32.0;
         cout << "Temperature in Fahrenheit: " << TempInFahrenheit << " F" << endl;
-        if(TempInCelsius > 30.0)
+        if(TempInCelsius > 34.0)
             daysabove34++;}
-        cout << "Number of days with temperature above 34C are: " << daysabove34 << endl;
-        
+        cout << "Number of days with temperature above 34C: " << daysabove34 << endl;
+
         return 0;
             
     }
